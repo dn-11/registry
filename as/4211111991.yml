@@ -2,3 +2,6 @@ name: RachelMisaka
 contact: rachelmisaka@outlook.com
 ip:
   - 172.16.105.0/24
+domain:
+  rachel.dn11:
+    - ns1.baimeow.dn11
