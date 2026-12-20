@@ -20,7 +20,7 @@ monitor:
   custom_node: |
     "itemStyle": {
         "color": "#f5b199",
-        "shadowBlur": 10,
+        "shadowBlur": 100,
         "shadowColor": "#f2a0a1",
         "shadowOffsetX": 0,
         "shadowOffsetY": 0
